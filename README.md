@@ -1,1 +1,9 @@
 # Laporan-Kelompok2
+
+**Kelas 3A-Kelompok 2:**
+**1. Azmia El Fakhira Averus (1251170005)**
+**2. Intania Arzaqina (1251170006)**
+**3. Sarah Nabila Ramadhanti (1251170043)**
+**4. Syifa Nayla Putri (1251170044)**
+**5. Amelia Rizkitha Lathifah (1251170125)**
+**6. Aisha Kamila (1251170132)**
