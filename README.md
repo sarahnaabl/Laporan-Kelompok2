@@ -17,3 +17,9 @@
 ## A. Pendahuluan ##
 
 Pengurutan data adalah langkah krusial dalam pemrograman untuk mengatur data menurut urutan tertentu. Bubble Sort, Selection Sort, Insertion Sort memiliki mekanisme dan efisiensi yang berbeda saat merapikan data. Dokumen ini menganalisis ketiganya berdasarkan banyaknya operasi, waktu yang dibutuhkan untuk menjalankan, dan konsumsi memori pada dataset yang kecil.
+
+## B. Metode Eksperimen ##
+
+1. Bubble Sort
+2. Selection Sort
+3. Insertion Sort
