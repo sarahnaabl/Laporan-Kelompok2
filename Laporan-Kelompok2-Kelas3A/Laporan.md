@@ -23,5 +23,6 @@ Pengurutan data adalah langkah krusial dalam pemrograman untuk mengatur data men
 1. Bubble Sort
 2. Selection Sort
 3. Insertion Sort
+
 Ketiga program dibuat menggunakan bahasa C dan diuji dengan dataset yang sama, yaitu tujuh angka: `24, 56, 37, 41, 83, 77, 22`. Setiap algoritma bertugas mengurutkan angka dari yang terkecil hingga terbesar.
 Waktu eksekusi diukur menggunakan fungsi `clock()`, sedangkan penggunaan memori diambil menggunakan `getrusage()` dengan nilai `ru_maxrss`. Pengukuran dilakukan pada laptop dan lingkungan yang sama.
