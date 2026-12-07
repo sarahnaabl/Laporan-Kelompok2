@@ -38,8 +38,10 @@ Ketiga algoritma berhasil mengurutkan data menjadi `22, 24, 37, 41, 56, 77, 83`
 | Insertion Sort | 0,000061 detik | 1,58 MB |
 
 ### Grafik Waktu Eksekusi
+<img width="824" height="498" alt="image" src="https://github.com/user-attachments/assets/6bf79726-275a-4b06-946b-5ddd0629e0fe" />
 
 ### Grafik Penggunaan RAM
+<img width="709" height="421" alt="image" src="https://github.com/user-attachments/assets/92d0e77e-52c0-4bfa-b675-70546e8de92f" />
 
 ## D. Analisis
 Berdasarkan hasil pengukuran, Selection Sort memiliki waktu eksekusi paling kecil, yaitu 0,000032 detik. Bubble Sort mencatat waktu 0,000035, sedangkan Insertion Sort membutuhkan waktu 0,000061 detik. Dengan demikian, pada dataset kecil yang digunakan dalam percobaan ini, Selection Sort menjadi algoritma dengan waktu eksekusi tercepat.
