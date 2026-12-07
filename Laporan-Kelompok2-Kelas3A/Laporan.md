@@ -16,7 +16,7 @@
 
 ## A. Pendahuluan ##
 
-Pengurutan data adalah langkah krusial dalam pemrograman untuk mengatur data menurut urutan tertentu. Bubble Sort, Selection Sort, Insertion Sort memiliki mekanisme dan efisiensi yang berbeda saat merapikan data. Dokumen ini menganalisis ketiganya berdasarkan banyaknya operasi, waktu yang dibutuhkan untuk menjalankan, dan konsumsi memori pada dataset yang kecil.
+Sorting adalah proses mengurutkan data berdasarkan urutan tertentu. Pada eksperimen ini, dilakukan perbandingan tiga algoritma sorting, yaitu Bubble Sort, Selection Sort, dan Insertion Sort. Tujuannya adalah mengetahui perbedaan waktu eksekusi dan penggunaan memori dari ketiga algoritma menggunakan bahasa pemrograman C.
 
 ## B. Metode Eksperimen ##
 
