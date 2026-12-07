@@ -36,3 +36,14 @@ Ketiga algoritma berhasil mengurutkan data menjadi `22, 24, 37, 41, 56, 77, 83`
 | Bubble Sort | 0,000035 detik | 1,57 MB|
 | Selection Sort | 0,000032 detik | 1,49 MB |
 | Insertion Sort | 0,000061 detik | 1,58 MB |
+
+### Grafik Waktu Eksekusi
+
+### Grafik Penggunaan RAM
+
+## D. Analisis
+
+## E. Version Controll
+Pengelolaan perubahan kode dilakukan menggunakan Git sebagai version control. File program dipisahkan menjadi `bubblesort.c`, `selection.c`, dan `insertionsort.c` agar setiap algoritma dapat diperiksa dan dijalankan secara terpisah. Riwayat perubahan dapat dilihat melalui commit Git.
+
+## F. Kesimpulan dan Rekomendasi
