@@ -54,7 +54,7 @@ Secara teori, kompleksitas waktu dan ruang ketiga algoritma adalah sebagai berik
 | Selection Sort | O(n²) | O(n²) | O(n²) | O(1) |
 | Insertion Sort | O(n) | O(n²) | O(n²) | O(1) |
 
->\*> Bubble Sort pada pemograman ini menggunakan tanda >tukar> untuk berhenti lebih awal jika tidak ada pertukaran. Oleh karena itu, best casenya adalah O(n). Auxilary Space O(1) berarti algoritma hanya memkai ruang tambahan yang tetap, seperti variabel sementara dan indeks, tanpa membuat penyimpanan tambahan yang bertambah mengikuti jumlah data.
+\* Bubble Sort pada pemograman ini menggunakan tanda tukar untuk berhenti lebih awal jika tidak ada pertukaran. Oleh karena itu, best casenya adalah O(n). Auxilary Space O(1) berarti algoritma hanya memkai ruang tambahan yang tetap, seperti variabel sementara dan indeks, tanpa membuat penyimpanan tambahan yang bertambah mengikuti jumlah data.
 
 Karna dataset hanya berisi tujuh angka dan waktu eksekusinya sangat kecil, selisih waktu yang di peroleh dapat di pengaruhi ketelitian pengukuran dan kondisi komputer. Hasil ini belum cukup untuk menyatakan bahwa satu algoritma selalu lebih baik untuk semua ukuran dan susunan data.
 
